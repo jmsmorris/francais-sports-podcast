@@ -1,0 +1,123 @@
+{
+  "episode_title": "Une journée difficile pour les Maple Leafs",
+  "segments": [
+    {
+      "kind": "intro",
+      "heading": "Bienvenue",
+      "paragraphs": [
+        "Bonjour ! Ici Martin, et bienvenue à votre balado sportif du matin, en français facile.",
+        "Voici ce qui s'est passé hier, lundi vingt et un décembre. Nous allons parler de hockey, de baseball et de ski. Il y a aussi une belle histoire de ping-pong.",
+        "À Toronto, la journée a été très difficile pour les Maple Leafs. À Edmonton, les Oilers ont gagné encore une fois. En Italie, un skieur suisse a gagné une course sous la pluie. Prenez votre café, et on commence !"
+      ],
+      "source_urls": []
+    },
+    {
+      "kind": "story",
+      "heading": "Nylander reste sur le banc",
+      "paragraphs": [
+        "Commençons avec la Ligue nationale de hockey, la LNH. Hier après-midi, à Toronto, les Maple Leafs ont perdu trois à zéro contre les Capitals de Washington. Ce n'est pas tout. Ils ont perdu leur cinquième match de suite.",
+        "Le match était surtout difficile pour William Nylander. En deuxième période, il a perdu la rondelle dans sa propre zone. Un joueur des Capitals, Alex Tuch, a volé la rondelle. Ensuite, Ryan Leonard a marqué le premier but du match.",
+        "Après cette erreur, l'entraîneur Jim Hiller a pris une décision claire. Il a laissé Nylander sur le banc pour toute la troisième période. Hiller a dit que tous les joueurs font des erreurs. Mais il a ajouté qu'il veut simplement que Nylander joue mieux.",
+        "Nylander a expliqué qu'il avait fait ce jeu mille fois. Il comprend qu'il est puni. Il a aussi dit que c'est un des moments les plus frustrants de sa carrière. Il n'a marqué qu'un seul but dans ses vingt derniers matchs.",
+        "Les partisans ne sont pas contents non plus. Ils ont hué l'équipe, et ils ont chanté « Congédiez Hiller ! ». Les Maple Leafs occupent la dernière place de l'Association de l'Est. Leur fiche est de douze victoires et vingt défaites, avec six défaites en prolongation ou en tirs de barrage. Le capitaine Auston Matthews a dit que les partisans ont le droit d'être en colère. Il a ajouté que l'équipe doit faire mieux."
+      ],
+      "source_urls": ["https://ici.radio-canada.ca/article/sports/2308960/jim-hiller-william-nylander-maple-leafs"]
+    },
+    {
+      "kind": "story",
+      "heading": "Les Oilers continuent de gagner",
+      "paragraphs": [
+        "Parlons maintenant d'une équipe qui va beaucoup mieux : les Oilers d'Edmonton. Dimanche soir, ils ont battu les Ducks d'Anaheim, trois à deux. C'est leur troisième victoire de suite.",
+        "Connor McDavid a marqué un but et il a donné une passe. Il mène toute la LNH avec quatre-vingt-deux points. Son coéquipier Leon Draisaitl suit avec soixante-huit points. Il a marqué un but et il a donné une passe, lui aussi.",
+        "Les Oilers ont aussi bien défendu. Les Ducks ont eu six avantages numériques. Un avantage numérique, c'est quand l'autre équipe a un joueur de moins sur la glace. Les Oilers ont résisté à chaque fois. Les Oilers n'ont perdu qu'une seule fois dans leurs onze derniers matchs. Maintenant, ils ont plusieurs jours de congé avant de jouer dimanche prochain, à Columbus."
+      ],
+      "source_urls": ["https://ici.radio-canada.ca/article/sports/2308743/oilers-edmonton-connor-mcdavid-ducks-anaheim"]
+    },
+    {
+      "kind": "story",
+      "heading": "Plekanec, le prince de Kladno",
+      "paragraphs": [
+        "Voici maintenant une belle histoire pour les partisans du Canadien de Montréal. Vous vous souvenez de Tomas Plekanec ? C'était un centre du Canadien. Il a joué mille et un matchs dans la LNH.",
+        "Aujourd'hui, il vit en Tchéquie, dans sa ville natale, Kladno. Il est entraîneur adjoint des Chevaliers de Kladno. Il est aussi directeur sportif. C'est un peu comme un directeur général. Il dit que c'est un emploi de rêve, parce qu'il travaille pour l'équipe de sa ville.",
+        "À Kladno, les partisans l'appellent le prince. Le roi, c'est Jaromir Jagr, une autre légende née dans la même ville. Dans l'aréna, il y a une grande fresque avec leurs deux visages.",
+        "Un Québécois joue là-bas : Daniel Audette. Il est venu à Kladno en partie à cause de Plekanec. Il dit que l'entraîneur aime encore niaiser sur la glace pendant les exercices. Niaiser, c'est un mot québécois. Cela veut dire s'amuser un peu et taquiner les autres."
+      ],
+      "source_urls": ["https://ici.radio-canada.ca/article/info/2308158/hockey-tomas-plekanec-kladno-tchequie"]
+    },
+    {
+      "kind": "story",
+      "heading": "Le hockey junior se prépare",
+      "paragraphs": [
+        "Passons au hockey junior. Dans la LHJMQ, les échanges continuent pendant la pause des fêtes. Hier, les Foreurs de Val-d'Or ont acquis le défenseur Jonathan Prud'homme. Il a dix-neuf ans. Les Foreurs ont donné trois choix de repêchage, et aussi les droits sur le gardien Émile Beaunoyer, aux Cataractes de Shawinigan.",
+        "Les Foreurs disent que Prud'homme est un joueur robuste. Cela veut dire qu'il est fort et qu'il joue avec beaucoup de contacts. Samedi, ils avaient déjà ajouté deux attaquants. Cette équipe veut vraiment gagner le trophée Gilles-Courteau au printemps.",
+        "Et à l'étranger, la fièvre du Championnat mondial junior approche. Le tournoi aura lieu à Edmonton et à Red Deer, du vingt-six décembre au cinq janvier. Hier soir, la Norvège a joué contre l'Allemagne à Blackfalds, en Alberta. C'était un match de préparation. Dans cette petite ville, des gens ont des racines norvégiennes. Une résidente, Connie Moerike, a dit qu'elle se sent plus proche de ses grands-parents quand elle encourage la Norvège."
+      ],
+      "source_urls": [
+        "https://ici.radio-canada.ca/article/info/2308875/foreurs-valdor-lhjmq-hockey-junior",
+        "https://ici.radio-canada.ca/article/info/2308859/hockey-junior-norvege-allemagne-blackfalds"
+      ]
+    },
+    {
+      "kind": "story",
+      "heading": "Une année difficile pour les Blue Jays",
+      "paragraphs": [
+        "Parlons maintenant de baseball. Les Blue Jays de Toronto ont vécu une année difficile en deux mille vingt-six. Pourtant, au printemps, ils étaient très confiants. Ils venaient de jouer la Série mondiale, pour la première fois en trente-deux ans.",
+        "Mais la saison a mal tourné très vite. Le lanceur Cody Ponce s'est blessé au genou dès la première série à domicile. Ensuite, plusieurs joueurs importants ont passé plus de temps à l'infirmerie que sur le terrain. L'équipe n'a jamais pris la tête de sa division et elle a raté les éliminatoires.",
+        "Le plus gros problème a été l'attaque. Les Blue Jays ont marqué six cent quarante-huit points. C'est le plus petit total des trente équipes des ligues majeures. Vladimir Guerrero fils n'a frappé que neuf circuits. Un circuit, c'est un coup de bâton qui envoie la balle hors du terrain.",
+        "Il y a quand même eu de bonnes nouvelles. Dylan Cease a été le meilleur lanceur de l'équipe. Le troisième but, Kazuma Okamoto, a frappé trente-trois circuits."
+      ],
+      "source_urls": ["https://ici.radio-canada.ca/article/sports/2308829/baseball-mlb-blue-jays-toronto-bilan"]
+    },
+    {
+      "kind": "story",
+      "heading": "Meillard gagne le slalom",
+      "paragraphs": [
+        "Passons aux sports olympiques, avec le ski alpin. Hier, en Italie, le Suisse Loïc Meillard a gagné le slalom d'Alta Badia. C'est sa dixième victoire en Coupe du monde. Il a gagné à trente ans, et c'est sa première victoire depuis janvier.",
+        "Meillard est le champion olympique de cette épreuve. Il était en tête après la première manche. Le Français Clément Noël a fini deuxième, à presque une demi-seconde. Le Finlandais Eduard Hallberg a pris la troisième place.",
+        "Dans notre épisode d'hier, on vous a parlé de Lucas Pinheiro Braathen. Le Brésilien a gagné le slalom géant dimanche. Hier, il était bien parti dans la deuxième manche. Mais il a fait une grosse faute près de la fin, et il a terminé septième. Il reste quand même le leader de la Coupe du monde. Il devance maintenant Marco Odermatt de cent quatre-vingt-douze points. La prochaine course aura lieu mercredi, à Madonna di Campiglio."
+      ],
+      "source_urls": ["https://ici.radio-canada.ca/article/sports/2308932/loic-meillard-slalom-alta-badia"]
+    },
+    {
+      "kind": "story",
+      "heading": "Zoé Patry rêve aux Jeux du Canada",
+      "paragraphs": [
+        "Finissons avec une jeune athlète de Sherbrooke. Zoé Patry joue au tennis de table, ou au ping-pong. Cet hiver, elle participera aux Jeux du Canada, à Québec.",
+        "Elle s'entraîne plus de vingt heures par semaine, dans un sous-sol, au Carrefour de l'Estrie. Sa mère, Julie Chapados, est une ancienne championne. Elle surveille chaque séance. Sa sœur Jasmine, qui a dix-neuf ans, s'entraîne avec elle. Zoé est plus jeune de trois ans, mais elle est meilleure.",
+        "Zoé dit qu'elle a fait la paix avec ça. Un podium serait incroyable, mais elle veut surtout avoir du plaisir."
+      ],
+      "source_urls": ["https://ici.radio-canada.ca/article/info/2308941/zoe-patry-tennis-table-jeux-canada-ping-pong"]
+    },
+    {
+      "kind": "vocabulary",
+      "heading": "Les mots du jour",
+      "paragraphs": [
+        "Voici maintenant les mots du jour.",
+        "Premier mot : une rondelle. C'est la petite pièce noire que les joueurs de hockey frappent. Par exemple : Nylander a perdu la rondelle.",
+        "Deuxième mot : un avantage numérique. C'est quand une équipe a plus de joueurs sur la glace, parce que l'autre équipe a un joueur puni. Par exemple : les Ducks ont eu six avantages numériques.",
+        "Troisième mot : robuste. Cela veut dire fort et solide. Par exemple : le défenseur est robuste.",
+        "Quatrième mot : un circuit. C'est un coup de bâton qui envoie la balle hors du terrain, au baseball. Par exemple : Okamoto a frappé trente-trois circuits.",
+        "Cinquième mot : niaiser. C'est un mot québécois. Cela veut dire taquiner, ou s'amuser. Par exemple : l'entraîneur aime niaiser pendant l'exercice.",
+        "Sixième mot : une manche. C'est une des parties d'une course de ski. Par exemple : Meillard était en tête après la première manche."
+      ],
+      "source_urls": []
+    },
+    {
+      "kind": "outro",
+      "heading": "Au revoir",
+      "paragraphs": [
+        "Voilà, c'est la fin de cet épisode. Hier, les Maple Leafs ont perdu encore, et Nylander a regardé la troisième période du banc. Les Oilers de McDavid, eux, ont gagné encore. Loïc Meillard a gagné à Alta Badia, et la jeune Zoé Patry rêve aux Jeux du Canada.",
+        "Merci d'avoir écouté. Répétez les mots du jour à voix haute, c'est un bon truc pour apprendre. Je vous souhaite une très belle journée. À demain matin !"
+      ],
+      "source_urls": []
+    }
+  ],
+  "vocabulary": [
+    {"french": "une rondelle", "english": "a puck"},
+    {"french": "un avantage numérique", "english": "a power play"},
+    {"french": "robuste", "english": "sturdy, physical"},
+    {"french": "un circuit", "english": "a home run"},
+    {"french": "niaiser", "english": "to goof around, to tease (Quebec French)"},
+    {"french": "une manche", "english": "a run (in ski racing) / an inning"}
+  ]
+}
