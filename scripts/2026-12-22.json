@@ -1,0 +1,153 @@
+{
+  "episode_title": "Le Canadien perd en prolongation, les Maple Leafs sombrent",
+  "segments": [
+    {
+      "kind": "intro",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Bonjour ! Ici Martin, et bienvenue à votre balado sportif du matin, en français facile.",
+        "Voici ce qui s'est passé hier, mardi vingt-deux décembre. C'était la dernière soirée de hockey avant le congé de Noël, et il y a eu beaucoup d'action.",
+        "Au programme : le Canadien de Montréal, qui a perdu en prolongation. Les Maple Leafs de Toronto, qui ont encore perdu. Une grande nouvelle pour Connor McDavid, et le Mondial junior qui approche. Ensuite, on parlera de ski, de basketball et d'une triste nouvelle du monde du soccer. Allons-y !"
+      ],
+      "source_urls": []
+    },
+    {
+      "kind": "story",
+      "heading": "Le Canadien perd en prolongation",
+      "paragraphs": [
+        "Commençons avec la Ligue nationale de hockey, la LNH. Hier soir, le Canadien de Montréal a perdu quatre à trois contre les Blue Jackets de Columbus. La prolongation, c'est la période supplémentaire quand le pointage est égal à la fin du match. Charlie Coyle a marqué le but gagnant après deux minutes et douze secondes.",
+        "Le match a été très animé. Dylan Larkin a ouvert la marque pour le Canadien à la fin de la première période. Ensuite, les Blue Jackets ont répondu, et l'équipe de Columbus a pris les devants en deuxième période. Mais Zachary Bolduc a créé l'égalité, trois à trois, au début de la troisième période. Le gardien du Canadien, Jacob Fowler, a arrêté vingt-quatre tirs.",
+        "Malgré cette défaite, le Canadien a récolté au moins un point dans un sixième match de suite. L'entraîneur-chef, Martin St-Louis, a dit qu'il y a encore de la place pour l'amélioration. Une bonne nouvelle : l'attaquant Chris Kreider est revenu au jeu. Il avait manqué dix-huit matchs à cause d'une blessure. Maintenant, le Canadien a trois jours de congé. Le prochain match aura lieu samedi, au Centre Bell, contre les Maple Leafs de Toronto."
+      ],
+      "source_urls": [
+        "https://ici.radio-canada.ca/article/sports/2309183/blue-jackets-prolongation-canadien-coyle",
+        "https://ici.radio-canada.ca/article/sports/2309044/chris-kreider-canadien-montreal-retour-blue-jackets"
+      ]
+    },
+    {
+      "kind": "story",
+      "heading": "Les Maple Leafs perdent un sixième match de suite",
+      "paragraphs": [
+        "Dans l'épisode d'hier, on vous a parlé des difficultés des Maple Leafs de Toronto. Il y a du nouveau, et ce n'est pas encore une bonne nouvelle.",
+        "Hier soir, à Detroit, les Maple Leafs ont perdu six à trois contre les Red Wings. C'est leur sixième défaite de suite. Jack Roslovic a marqué après seulement trente-cinq secondes de jeu. Mais les Red Wings ont répondu rapidement.",
+        "Le héros de la soirée est Kirby Dach. Il a marqué son premier but avec les Red Wings. Avant, il jouait pour le Canadien de Montréal. Il a changé d'équipe dans l'échange qui a envoyé Dylan Larkin à Montréal, le vingt-deux novembre. À la fin du match, Auston Matthews et John Tavares ont marqué, mais c'était trop tard."
+      ],
+      "source_urls": [
+        "https://ici.radio-canada.ca/article/sports/2309187/kirby-dach-red-wings-maple-leafs"
+      ]
+    },
+    {
+      "kind": "story",
+      "heading": "Une belle nouvelle pour Connor McDavid",
+      "paragraphs": [
+        "Parlons maintenant d'une belle nouvelle, loin de la patinoire. Connor McDavid, le capitaine des Oilers d'Edmonton, et sa conjointe, Lauren, attendent un bébé. Ils l'ont annoncé hier sur Instagram, avec des photos. Dans le message, ils disent que leur chien, Lenny, va devenir un grand frère. C'est un peu drôle, non ?",
+        "Dans l'épisode d'hier, on vous a dit que McDavid mène la LNH. C'est toujours vrai : il a quatre-vingt-deux points en trente-neuf matchs. Les Oilers sont au premier rang de la ligue. Ils sont maintenant en pause pour les fêtes, et ils vont jouer le vingt-sept décembre contre les Blue Jackets, à Columbus."
+      ],
+      "source_urls": [
+        "https://ici.radio-canada.ca/article/info/2309133/connor-lauren-mcdavid-enceinte-oilers"
+      ]
+    },
+    {
+      "kind": "story",
+      "heading": "Le Mondial junior approche",
+      "paragraphs": [
+        "Passons au hockey junior. Le Championnat mondial de hockey junior commence samedi, à Edmonton et à Red Deer, en Alberta. Hier, l'équipe du Canada a battu la Suède, trois à deux, à Edmonton. C'est sa troisième victoire de suite en préparation. Le Canada a donc une fiche parfaite avant le tournoi.",
+        "Mais il y a aussi un problème. Hockey Canada a dit que l'équipe canadienne ne pourra pas porter son chandail officiel à la feuille d'érable pendant le tournoi. Elle devra porter un chandail générique, c'est-à-dire un chandail simple, sans les symboles habituels. Cela vaut aussi pour le Championnat mondial féminin des moins de dix-huit ans, en janvier, en Tchéquie.",
+        "Pourquoi ? C'est un conflit d'affaires. La Fédération internationale de hockey sur glace, l'IIHF, veut contrôler les droits commerciaux des chandails. Hockey Canada dit qu'il est très déçu. L'IIHF répond que le Canada présente mal la situation, et que personne n'empêche les athlètes de représenter leur pays avec fierté. Les deux côtés se battent devant un tribunal en Suisse."
+      ],
+      "source_urls": [
+        "https://ici.radio-canada.ca/article/info/2309178/hockey-junior-canada-suede",
+        "https://ici.radio-canada.ca/article/sports/2309057/equipes-canadiennes-porteront-chandails-generiques-deux-tournois"
+      ]
+    },
+    {
+      "kind": "story",
+      "heading": "Du hockey avant la cloche",
+      "paragraphs": [
+        "Voici une belle initiative pour les jeunes. À Clarence-Rockland, dans l'Est de l'Ontario, cinq écoles catholiques francophones envoient leurs élèves sur la glace à sept heures, chaque vendredi matin, avant les cours.",
+        "Le directeur d'école Jean-François Dion a eu l'idée. Il avait remarqué que le vendredi était une journée difficile. Une cinquantaine d'élèves de la quatrième à la sixième année participent. Un élève, Étienne Proulx, dit que ça aide à commencer la journée du bon pied.",
+        "Le programme coûte soixante dollars pour six séances. C'est abordable, parce que le temps de glace coûte cher. Pour participer, il faut seulement savoir lacer ses patins. Et il faut bien se comporter à l'école."
+      ],
+      "source_urls": [
+        "https://ici.radio-canada.ca/article/info/2309078/hockey-ecole-programme-pratiques"
+      ]
+    },
+    {
+      "kind": "story",
+      "heading": "Lara Colturi gagne à Courchevel",
+      "paragraphs": [
+        "Passons aux sports d'hiver, avec le ski alpin. Hier, en France, la skieuse Lara Colturi a gagné le slalom de la Coupe du monde, à Courchevel. Elle a vingt ans et elle représente l'Albanie. C'est sa deuxième victoire cet hiver. Elle est montée sur le podium dans les quatre slaloms de la saison.",
+        "Elle a gagné avec plus d'une seconde d'avance sur la Suissesse Camille Rast. L'Autrichienne Katharina Truppe a pris la troisième place. Après sa course, Colturi a dit avec humour qu'elle avait bu trop de café, parce que la deuxième manche avait lieu très tard, à vingt heures quarante-cinq.",
+        "Du côté canadien, la Québécoise Laurence St-Germain a fini en vingt-cinquième place. Justine Lamontagne a raté un virage et n'a pas terminé sa deuxième descente. La prochaine course aura lieu les vingt-huit et vingt-neuf décembre, en Autriche."
+      ],
+      "source_urls": [
+        "https://ici.radio-canada.ca/article/sports/2309140/lara-colturi-coupe-monde-slalom-courchevel"
+      ]
+    },
+    {
+      "kind": "story",
+      "heading": "Le ski de fond cherche la neige",
+      "paragraphs": [
+        "Il y a un autre problème pour les skieurs : le manque de neige. Au Québec, plusieurs centres de ski de fond n'ont pas assez de neige pour ouvrir. À Drummondville, le centre Ski de fond Saint-François a environ six cents abonnements de moins que l'an dernier à pareille date.",
+        "Les athlètes d'élite doivent voyager pour s'entraîner. Les fondeurs de l'équipe nationale se préparent pour les Championnats du monde juniors, en Estonie, en janvier. Ils ont trouvé de la neige au Saguenay, dans un parc de Chicoutimi. Leur entraîneur, Louis Bouchard, a dit en riant : « On est des chasseurs de neige, on a trouvé notre proie ! »"
+      ],
+      "source_urls": [
+        "https://ici.radio-canada.ca/article/info/2309143/ski-fond-pierre-harvey",
+        "https://ici.radio-canada.ca/article/info/2308901/ski-fond-saint-francois-drummondville-manque-neige"
+      ]
+    },
+    {
+      "kind": "story",
+      "heading": "Une équipe de la NBA à Las Vegas",
+      "paragraphs": [
+        "Passons au basketball. Hier, la NBA a accepté d'ajouter une équipe à Las Vegas. Le vote des propriétaires a été unanime. La nouvelle équipe va commencer à jouer pendant la saison deux mille vingt-neuf, deux mille trente.",
+        "Le groupe qui obtient l'équipe est mené par Nancy Walton Laurie et son mari, Bill Laurie. Ils offrent treize milliards de dollars américains. C'est la première expansion de la ligue depuis vingt-quatre ans. La prochaine étape pourrait être une équipe à Seattle. Un vote est attendu au début de l'année prochaine."
+      ],
+      "source_urls": [
+        "https://ici.radio-canada.ca/article/sports/2309171/nba-equipe-expansion-las-vegas"
+      ]
+    },
+    {
+      "kind": "story",
+      "heading": "Le procès de la mort de Maradona",
+      "paragraphs": [
+        "Finissons avec le soccer et une nouvelle sérieuse. Diego Maradona, la légende argentine, est mort en novembre deux mille vingt, à l'âge de soixante ans. Hier, un tribunal argentin a condamné six professionnels de la santé qui s'occupaient de lui.",
+        "Le neurochirurgien Leopoldo Luque a reçu dix ans de prison. La psychiatre Agustina Cosachov a reçu neuf ans, et la coordinatrice médicale Nancy Forlini, huit ans. Les trois autres accusés ont reçu des peines plus courtes. Le tribunal leur reproche des négligences. Les accusés disent qu'ils ne sont pas responsables."
+      ],
+      "source_urls": [
+        "https://ici.radio-canada.ca/article/sports/2309024/peines-de-10-9-8-ans-pour-trois-accuses-proces-mort-maradona",
+        "https://ici.radio-canada.ca/en-bref/90-18315/mort-maradona-condamnation-soignants-argentine"
+      ]
+    },
+    {
+      "kind": "vocabulary",
+      "heading": "Les mots du jour",
+      "paragraphs": [
+        "Voici les mots du jour. Premier mot : la prolongation. C'est la période supplémentaire quand le pointage est égal. Par exemple : le Canadien a perdu en prolongation.",
+        "Deuxième mot : un chandail. C'est le vêtement que portent les joueurs. Par exemple : le chandail du Canada a une feuille d'érable.",
+        "Troisième mot : un gardien. C'est le joueur qui protège le filet. Par exemple : le gardien a arrêté vingt-quatre tirs.",
+        "Quatrième mot : le congé. C'est une pause, des jours sans travail. Par exemple : le Canadien a trois jours de congé.",
+        "Cinquième mot : la manche. C'est une des parties d'une course de ski. Par exemple : la deuxième manche a eu lieu très tard.",
+        "Sixième mot : une peine. C'est la punition décidée par un tribunal. Par exemple : le médecin a reçu une peine de dix ans."
+      ],
+      "source_urls": []
+    },
+    {
+      "kind": "outro",
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Voilà, c'est la fin de l'épisode. Hier, le Canadien a perdu en prolongation, les Maple Leafs ont perdu un sixième match de suite, et Connor McDavid va devenir papa. Le Mondial junior commence samedi, avec un chandail différent pour le Canada. Et Lara Colturi a gagné à Courchevel.",
+        "Merci d'avoir écouté. Continuez à pratiquer votre français, un peu chaque jour. Passez une belle journée, et à demain matin !"
+      ],
+      "source_urls": []
+    }
+  ],
+  "vocabulary": [
+    {"french": "la prolongation", "english": "overtime"},
+    {"french": "un chandail", "english": "a jersey"},
+    {"french": "un gardien", "english": "a goalie"},
+    {"french": "le congé", "english": "time off, break"},
+    {"french": "la manche", "english": "a run (in ski racing)"},
+    {"french": "une peine", "english": "a sentence"}
+  ]
+}
